@@ -40,3 +40,9 @@ Preempting: In HSRP, a higher-priority router takes over as the active router if
 Virtual Router Redundancy Protocol (VRRP): An open standard redundancy protocol that functions similarly to HSRP, with a few differences: it supports multiple routers and has a simple, automatic election scheme. ^ba9d92
 
 Gateway Load Balancing Protocol (GLBP): A Cisco protocol that adds load balancing. Allows multiple routers to provide redundancy for the virtual IP address assigned to a group of routers. ^e17c80
+
+### Related Notes
+
+* [[High Availability and Redundancy]]
+* [[Routing Fundamentals]]
+* [[Routing Protocols]]

@@ -85,3 +85,9 @@ Routing Loop: When packets bounce between routers endlessly because their routin
 Split Horizon: Prevents a route learned on one interface from being advertised back out that same interface. If a route came in on an interface, it can't go back out that interface. ^0e444c
 
 Poison Reverse: A route learned on one interface is advertised back out that same interface with a metric considered infinite. This tells the neighbor never to send traffic for that network back through this router, since the route is too expensive. ^869f92
+
+### Related Notes
+
+* [[Layer 3 (Network Layer)]]
+* [[Network Device Commands and Discovery Protocols]]
+* [[Routing Redundancy]]

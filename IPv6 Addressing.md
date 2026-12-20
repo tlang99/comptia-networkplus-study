@@ -75,3 +75,9 @@ Tunneling: Enables one network protocol to communicate within another by encapsu
 NAT64: A network address translation mechanism that lets IPv6-only devices communicate with IPv4 servers and devices, converting IPv6 to IPv4 and vice versa as needed. ^8835b9
 
 NAT64 Gateway: When an IPv6-only device sends traffic to an IPv4 address, the traffic is directed to this gateway, which converts it to IPv4, or vice versa. It keeps a table to track the translation mappings. ^947084
+
+### Related Notes
+
+* [[IPv4 Addressing]]
+* [[Layer 3 (Network Layer)]]
+* [[Subnetting]]

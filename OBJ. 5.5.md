@@ -1,11 +1,7 @@
-### Testing a Network
+### Network Troubleshooting Tools and Protocols
 
-Networks can be tested using a [[#^d548bf|cable tester]].
-
-An additional tool, the [[#^ee8800|fox and hound (toner probe)]], identifies which cable you're working with.
-
-### Glossary
-
-Cable Tester: A tool used to test network cables. ^d548bf
-
-Fox and Hound (Toner Probe): A tool with two parts. Plug one end into a network jack, then touch the probe to a cable. It alerts you if that cable is the same one plugged into the jack, which identifies which cable you're working with. ^ee8800
+This objective covers using the appropriate tool or protocol to solve networking issues:
+* [[Network Troubleshooting Hardware Tools]]: cable prep and testing tools, tone tracing, TDR, fiber light meter, TAP, and spectrum analyzer
+* [[Network Troubleshooting Software Tools]]: wireless analyzer, packet capture, speed test, port scanner, NetFlow analyzer, and IP scanner
+* [[Command-Line Network Tools]]: ipconfig, ifconfig, ip, ping, traceroute, nslookup, dig, hostname, arp, netstat, tcpdump, and nmap
+* [[Network Device Commands and Discovery Protocols]]: show commands across Cisco, Juniper, and Sidewinder, plus LLDP and CDP

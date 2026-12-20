@@ -75,3 +75,8 @@ Band Steering: Optimizes how client devices are distributed across frequency ban
 Multiple-Input Multiple-Output (MIMO): Data is split across multiple antennas and multiplexed into a single stream for processing. ^a021f4
 
 Multi-User MIMO (MU-MIMO): Multipath wireless technology that allows multiple users to access the wireless network and access point at the same time. MIMO acts sort of like a hub, while MU-MIMO acts more like a switch and helps avoid collisions. ^44bbb1
+
+### Related Notes
+
+* [[Wireless Networks]]
+* [[Wireless Security]]

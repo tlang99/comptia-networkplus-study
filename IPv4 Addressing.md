@@ -89,3 +89,10 @@ BOOTP: Automatically assigns IP addresses and allows a workstation to load a cop
 DHCP: Assigns an IP address from an assignable scope, or pool, of addresses, and can configure numerous other options. The modern version of BOOTP. ^069c30
 
 ZeroConf: A newer technology based on APIPA that provides many of the same features, plus some new ones. ^5ddef9
+
+### Related Notes
+
+* [[Command-Line Network Tools]]
+* [[IPv6 Addressing]]
+* [[Layer 3 (Network Layer)]]
+* [[Subnetting]]

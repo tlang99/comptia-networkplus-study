@@ -63,3 +63,10 @@ Unidirectional Antenna: Focuses on a single direction to provide a more concentr
 Yagi Antenna: A directional antenna that provides high signal gain with a narrow beamwidth. Best for capturing or sending signals over long distances to or from a specific, fixed location. Very similar to a unidirectional antenna. ^b4b08e
 
 Parabolic Antenna: A special type of unidirectional antenna that gives the signal a different curvature. Often used with microwave and satellite TV signals. Think of a curved dish. ^537354
+
+### Related Notes
+
+* [[Network Documentation and Agreements]]
+* [[Network Troubleshooting Software Tools]]
+* [[Wireless Frequencies and Standards]]
+* [[Wireless Security]]

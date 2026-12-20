@@ -32,3 +32,11 @@ Packet Reordering: Ensures that all data reaches the receiver correctly at the e
 Internet Control Message Protocol (ICMP): Sends error messages and operational information to an IP destination. The most commonly used ICMP tools are `ping` and `tracert`. ^6c9ec7
 
 Multi-layer Switch: Has the features of both a Layer 2 switch and a router. A switch is ALWAYS a Layer 2 device unless it is a multi-layer switch, in which case it is a Layer 3 device. ^7dafd8
+
+### Related Notes
+
+* [[IPv4 Addressing]]
+* [[IPv6 Addressing]]
+* [[Layer 2 (Data Link Layer)]]
+* [[Layer 4 (Transport Layer)]]
+* [[Routing Fundamentals]]

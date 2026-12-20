@@ -9,6 +9,10 @@
 
 [[Transceivers]] transmit and receive data, and convert between protocols and media types, like fiber to copper. Covers the SFP and QSFP form factors.
 
+### WAN and Internet Connections
+
+[[WAN and Internet Connections]] covers how sites connect to the internet: fiber (FTTx), DSL, cable, satellite, cellular, leased lines, MPLS, microwave, and WiMAX.
+
 ### Glossary
 
 Media: Physical material used to transfer data between devices. ^7c1e40

@@ -42,3 +42,10 @@ Bridge Protocol Data Unit (BPDU): The messages switches exchange in STP. Non-des
 Link Cost: Associated with the speed of a link. The lower the link's speed, the higher the cost. ^3f6efa
 
 Broadcast Storm: Multiple copies of frames being forwarded back and forth until they consume the network. ^4caddc
+
+### Related Notes
+
+* [[DoS and Switch Attacks]]
+* [[High Availability and Redundancy]]
+* [[Layer 2 (Data Link Layer)]]
+* [[VLANs]]

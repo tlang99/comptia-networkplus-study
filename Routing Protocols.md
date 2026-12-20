@@ -85,3 +85,8 @@ PIM Dense Mode (PIM-DM): Uses periodic flood and prune behavior to form an optim
 PIM Sparse Mode (PIM-SM): Uses a shared distribution tree, then creates an optimal distribution tree through the shortest path tree. ^27d41c
 
 Generic Routing Encapsulation (GRE): A tunneling protocol that encapsulates a wide variety of network layer protocols inside virtual point-to-point links over an IP network. Operates at Layer 3 and is configured on the network's router. Useful for connecting similar topologies over a different intermediate network, creating a direct link between two locations. Not encrypted on its own, but can be combined with a VPN. ^f1317d
+
+### Related Notes
+
+* [[Routing Fundamentals]]
+* [[Routing Redundancy]]

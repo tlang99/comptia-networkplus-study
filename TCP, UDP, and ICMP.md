@@ -47,3 +47,8 @@ ICMP Flood Attack: Overloading a target machine with a large number of ICMP Echo
 Ping of Death: Exploits a vulnerability in older systems where the attacker sends malformed or oversized packets via ICMP. When the target tries to load a packet over its maximum allowed size, it can cause a buffer overflow. ^708192
 
 Distributed Denial of Service Attack (DDoS): Attacker uses a network of compromised computers (botnets) to generate a significant amount of traffic and overwhelm a network. ^8192a3
+
+### Related Notes
+
+* [[Command-Line Network Tools]]
+* [[Web, Email, and File Transfer Protocols]]

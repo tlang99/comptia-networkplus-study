@@ -47,3 +47,12 @@ Statistical Time-Division Multiplexing (StatTDM): Dynamically allocates time slo
 Frequency-Division Multiplexing (FDM): Divides the medium into channels based on frequencies and each session is transmitted over a different channel. ^134185
 
 Multiplexing: Combines multiple signals into a single signal and transmits them over a medium. Allows for multiple devices to use the medium synchronously. ^31bf91
+
+### Related Notes
+
+* [[Copper Cabling]]
+* [[Fiber Cabling]]
+* [[Layer 2 (Data Link Layer)]]
+* [[Network Troubleshooting Hardware Tools]]
+* [[Network Troubleshooting Methodology]]
+* [[Transceivers]]

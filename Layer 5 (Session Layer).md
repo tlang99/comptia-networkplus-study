@@ -16,3 +16,8 @@ Session Teardown: Ending the session once the transfer is done or when the other
 H.323: Protocol used to set up, maintain, and tear down voice and video connections, used over RTP. ^6cf209
 
 NetBIOS: Used to share files over a network. ^7d031a
+
+### Related Notes
+
+* [[Layer 4 (Transport Layer)]]
+* [[Layer 6 (Presentation Layer)]]

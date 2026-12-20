@@ -42,3 +42,10 @@ Secure File Transfer Protocol (SFTP) / SSH File Transfer Protocol: Created to ad
 Trivial File Transfer Protocol (TFTP): Operates on port 69. A more basic version of FTP, designed for sending files when minimal security is sufficient. ^091a2b
 
 Server Message Block (SMB): Operates on port 445. Allows computer apps to read and write to files and request services from server programs, letting Windows computers share files over a network. Used inside LANs, not for sending data across the internet like FTP or SFTP. ^1a2b3c
+
+### Related Notes
+
+* [[Encryption and IPsec]]
+* [[Layer 7 (Application Layer)]]
+* [[Remote Access and Network Service Protocols]]
+* [[TCP, UDP, and ICMP]]

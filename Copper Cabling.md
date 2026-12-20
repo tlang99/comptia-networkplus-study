@@ -152,3 +152,10 @@ Straight-Through Cable (Patch Cable): Contains the exact same pinout on both end
 Crossover Cable: Swaps the send and receive pins on the other end of the cable when the connector and its pinout are created, so one end is 568A and the other end is 568B. Used to connect DTE to DTE or DCE to DCE. ^f2c615
 
 Medium Dependent Interface Crossover (MDIX): An automated way to electronically simulate a crossover cable, even when using a straight-through patch cable. Implemented by modern switches. ^03d726
+
+### Related Notes
+
+* [[Ethernet Fundamentals]]
+* [[Fiber Cabling]]
+* [[Layer 1 (Physical Layer)]]
+* [[Network Troubleshooting Hardware Tools]]

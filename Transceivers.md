@@ -46,3 +46,7 @@ Quad Small Form-factor Pluggable Plus (QSFP+): 40 Gbps. Compact and hot pluggabl
 Quad Small Form-factor Pluggable 28 (QSFP28): 100 Gbps. Compact and hot pluggable. ^cd5683
 
 Quad Small Form-factor Pluggable 56 (QSFP56): 200 Gbps. Compact and hot pluggable. ^c451b6
+
+### Related Notes
+
+* [[Fiber Cabling]]

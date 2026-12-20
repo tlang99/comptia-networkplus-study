@@ -34,6 +34,22 @@ NAC can also be tailored to other requirements:
 
 If a device fails inspection, it's quarantined and stays there until it's fixed (remediated) and deemed trustworthy.
 
+### Device Hardening
+
+[[Device Hardening]] covers reducing a device's attack surface, hardening techniques, and EOL vs. EOS.
+
+### Key Management
+
+[[#^cc3758|Key management]] is how an organization generates, stores, and exchanges encryption keys. Keys must be stored securely and changed periodically.
+
+### ACLs and Security Zones
+
+[[ACLs and Security Zones]] covers ACL rules, implicit vs. explicit deny, trusted and untrusted zones, screened subnets, bastion hosts, and jumpboxes.
+
+### Content Filtering
+
+[[Content Filtering and Proxies]] covers URL, keyword, and port filtering, and proxy types.
+
 ### Glossary
 
 Network Access Control (NAC): A method of increasing a network's security by inspecting devices trying to connect to it. Each device presents itself for inspection when it first attempts to connect. ^d529c1
@@ -63,3 +79,5 @@ Location-Based Access Control: Uses geolocation to verify the physical location 
 Role-Based Access Control: Provides or limits access based on the user's role in the organization. ^db6b6a
 
 Rule-Based Access Control: Uses a set of predefined rules to grant or deny access based on logical conditions. ^2701f4
+
+Key Management: How an organization generates, stores, and exchanges encryption keys. Keys must be securely stored and should be changed periodically. ^cc3758

@@ -78,3 +78,11 @@ Physical Contact (PC): A polish with a slight curvature. Lower back reflection t
 Ultra Physical Contact (UPC): An updated version of PC with a dome-shaped end face. Lower back reflection than PC. Found in broadband, data, and video uses. Good balance between performance and cost. ^5a7d62
 
 Angled Physical Contact (APC): A polish with an 8 degree angle. Least amount of back reflection. Often used in long-haul applications like undersea connections. Expensive. ^cc33bb
+
+### Related Notes
+
+* [[Copper Cabling]]
+* [[Layer 1 (Physical Layer)]]
+* [[Network Troubleshooting Hardware Tools]]
+* [[Transceivers]]
+* [[WAN and Internet Connections]]

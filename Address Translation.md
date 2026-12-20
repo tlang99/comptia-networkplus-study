@@ -36,3 +36,7 @@ Inside Global: A public IP address referencing an inside device. ^dfb5f5
 Outside Local: A private IP address referencing an outside device. ^300e6e
 
 Outside Global: A public IP address referencing an outside device. ^95edef
+
+### Related Notes
+
+* [[Firewalls]]

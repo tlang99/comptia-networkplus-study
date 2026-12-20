@@ -14,3 +14,10 @@ Layer 7 protocols include:
 Application Services: Unite communicating components from more than one network application. Includes protocols like POP3, IMAP, and SMTP. ^a0364d
 
 Service Advertisement: Sending out an announcement to other devices on the network to state the services a device offers. ^b1475e
+
+### Related Notes
+
+* [[Layer 6 (Presentation Layer)]]
+* [[Network Troubleshooting Methodology]]
+* [[Remote Access and Network Service Protocols]]
+* [[Web, Email, and File Transfer Protocols]]

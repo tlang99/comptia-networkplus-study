@@ -41,3 +41,9 @@ User Datagram Protocol (UDP): Connectionless protocol that is an unreliable way 
 Windowing: Allows clients to adjust the amount of data in each segment. More segments can be sent if no retransmissions are occurring, or fewer if many retransmissions are occurring. ^b14d5e
 
 Buffering: Occurs when devices allocate memory to store segments if bandwidth is not readily available, then transmit them once it is. ^c25e6f
+
+### Related Notes
+
+* [[Layer 3 (Network Layer)]]
+* [[Layer 5 (Session Layer)]]
+* [[TCP, UDP, and ICMP]]

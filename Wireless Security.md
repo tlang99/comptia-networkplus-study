@@ -86,3 +86,12 @@ Simultaneous Authentication of Equals (SAE): A protocol designed to enhance the 
 Wi-Fi Protected Setup (WPS): Not an encryption or security protocol, but a network security standard meant to simplify setting up a secure Wi-Fi connection, so non-technical users can set up secure networks more easily. Associated with push button configuration. Vulnerable to brute-force attacks, so WPS should be disabled. ^16e9b8
 
 Captive Portal: A common feature in modern Wi-Fi networks, especially guest and public networks. Intercepts the user's network connection and redirects them to a web page to authenticate or agree to terms of service. ^6f01cc
+
+### Related Notes
+
+* [[Authentication Methods]]
+* [[Encryption and IPsec]]
+* [[IoT, OT, and BYOD]]
+* [[Rogue Devices]]
+* [[Wireless Frequencies and Standards]]
+* [[Wireless Networks]]

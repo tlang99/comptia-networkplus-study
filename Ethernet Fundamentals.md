@@ -77,3 +77,8 @@ Auto-Negotiation: Allows devices to select the highest-performance settings they
 Maximum Transmission Unit (MTU): The largest size of a data packet or frame that can be sent over a network, measured in bytes. The standard on wired Ethernet is 1500 bytes. ^8a0209
 
 Jumbo Frames: Any frame that exceeds the standard Ethernet MTU of 1500 bytes. Generally configured to a default size of 9000 bytes. ^00a0f3
+
+### Related Notes
+
+* [[Copper Cabling]]
+* [[Layer 2 (Data Link Layer)]]

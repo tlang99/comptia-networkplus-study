@@ -90,6 +90,33 @@ NOTE: Dion says this is important to remember for the exam:
 * When a switch is mentioned, it is almost always a standard Layer 2 switch focused on MAC addresses, unless it's specifically called a multilayer or Layer 3 switch.
 * When a router is mentioned, it is a Layer 3 device focused on IP addresses.
 
+### Firewalls
+
+[[Firewalls]] covers firewall types (packet-filtering, stateful, NGFW, UTM) and how to read an ACL.
+
+IDS/IPS
+
+Sort is a software based IDS that is open source. When it sees something that looks suspicious it will log it and alert the administrator, but it takes no action. An IPS or if Snort is configed this way, it will actually do all of this + stop and block data it thinks is malicious. Very good for DoS attack.''
+
+Signature Based Detection: detection that is triggered by a signature that contains a unique byte string or pattern
+
+IPS will block a matching signature that is not threatening, causing issues
+
+Policy Based Detection: Relies on a specific declaration of a security policy
+
+Anomaly Based Detection:
+
+Statistical Anomaly Based: Watches traffic patterns to build baseline and flags things that are outside the normal
+
+Non Statistical Anomaly: Administrator defines the patterns or baselines
+
+Network-based IDS/IPS: Protects the entire network
+
+Host-based IDS/IPS: Software based that is installed on a host
+
+Can be used together for max protection
+
+
 ### Glossary
 
 Clients: Devices that users access the network with. Ex. Laptops, workstations, smartphones, and tablets. ^a1c3e9

@@ -82,6 +82,10 @@ Traffic Flows describe how data moves in and around a data center:
 * [[#^15a6e9|North-South]], which is either [[#^6f0d3c|Northbound]] or [[#^92c8a5|Southbound]]
 * [[#^d5b14f|East-West]]
 
+### WAN Connections
+
+Microwave, WiMAX, and the other WAN connection types are in [[WAN and Internet Connections]].
+
 ### Glossary
 
 Personal Area Network (PAN): Smallest type of wired or wireless network which usually covers a distance of about 10 feet or less. ^3d9f12

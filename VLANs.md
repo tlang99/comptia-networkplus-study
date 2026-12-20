@@ -46,3 +46,10 @@ Native (Default) VLAN: The one VLAN on a trunk port whose frames are not tagged 
 Voice VLAN: A specialized VLAN dedicated to voice traffic, particularly VoIP. Separates voice traffic from regular traffic to ensure the quality and reliability of calls, since voice is especially sensitive to delays. Improves call quality, latency, jitter, and packet loss. ^8c5e53
 
 Link Aggregation: Also known as port channeling or bonding. Combines multiple network connections into a single logical link that shares their bandwidth. Ex. with one 1 Gbps cable between two switches, if it fails the devices on each side can't communicate. With four 1 Gbps cables and link aggregation, they're treated as essentially one cable and share their bandwidth. Commonly used for trunk links between switches. ^12b1b9
+
+### Related Notes
+
+* [[DoS and Switch Attacks]]
+* [[Layer 2 (Data Link Layer)]]
+* [[Network Device Commands and Discovery Protocols]]
+* [[Spanning Tree Protocol]]

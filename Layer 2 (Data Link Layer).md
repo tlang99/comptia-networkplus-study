@@ -30,3 +30,10 @@ Organizationally Unique Identifier: The first 6 digits of a MAC address, which i
 Logical Link Control (LLC): Provides connection services and allows acknowledgement of receipt of messages. It is the most basic form of flow control. It also provides basic error control functions, such as allowing the receiver to inform the sender that a frame wasn't received or was received corrupted. It does this using a [[#^a64c1b|Checksum]]. ^3d95e0
 
 Checksum: Even or odd. If all bits add up to an even number, it is assumed good. If the last bit is odd and all numbers add up to an odd number, this is also good. If not, it will ask for a retransmission of the frame. ^a64c1b
+
+### Related Notes
+
+* [[Ethernet Fundamentals]]
+* [[Layer 3 (Network Layer)]]
+* [[Spanning Tree Protocol]]
+* [[VLANs]]

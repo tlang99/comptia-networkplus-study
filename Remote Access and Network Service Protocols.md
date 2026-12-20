@@ -43,3 +43,11 @@ Network Time Protocol (NTP): Used to synchronize the clocks of computers over a 
 Session Initiation Protocol (SIP): Used for initiating, maintaining, and terminating real-time sessions that involve voice, video, messaging, and other communication services. Uses port 5060 over UDP and TCP, and port 5061 over TCP for encrypted signaling with TLS. ^b4c5d7
 
 Lightweight Directory Access Protocol (LDAP): Protocol for accessing and maintaining distributed directory information services over a network. Uses port 389 over TCP and UDP. LDAP is insecure and unencrypted. LDAPS, or LDAP over SSL, is the newer, encrypted version and uses port 636 over TCP. ^c5d6e8
+
+### Related Notes
+
+* [[Device Hardening]]
+* [[Layer 7 (Application Layer)]]
+* [[Remote Access Methods]]
+* [[SNMP and Network Sensors]]
+* [[Web, Email, and File Transfer Protocols]]
